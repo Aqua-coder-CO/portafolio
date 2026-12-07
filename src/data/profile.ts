@@ -146,19 +146,6 @@ export const profile: Profile = {
       githubUrl: "https://github.com/thadallender/bonhome",
       featured: true,
     },
-    {
-      id: "2",
-      title: "Stella",
-      description:
-        "Analista de builds de Genshin Impact: qué llevar, qué farmear y cuánto cuestan los materiales.",
-      longDescription:
-        "Sitio para consultar 124 personajes, con armas, artefactos, equipos y el gasto de materiales. Hay 20 guías curadas y el resto se genera al sincronizar personajes nuevos con genshin-db.",
-      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
-      image: "/projects/stella.png",
-      liveUrl: "https://stella-gs.vercel.app",
-      githubUrl: "https://github.com/Aqua-coder-CO/StellaGS",
-      featured: true,
-    },
   ],
   experience: [
     {
